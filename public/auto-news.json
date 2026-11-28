@@ -1,5 +1,17 @@
 [
   {
+    "id": "bacf1389cf533ea12ce5bafe67e044a6",
+    "vendor": "Hugging Face Blog",
+    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+    "date": "2026-11-26",
+    "sourceType": "RSS",
+    "isManual": false,
+    "summary": "暂无智能摘要（双引擎均超时）",
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
+    "link": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+  },
+  {
     "id": "29c33f1d28b1c76b933bc84f11a45687",
     "vendor": "NVIDIA Developer News",
     "title": "How to Run NVIDIA Cosmos 3 on Local AI Devices Using Hugging Face Diffusers",
@@ -12,6 +24,18 @@
     "link": "https://developer.nvidia.com/blog/how-to-run-nvidia-cosmos-3-on-local-ai-devices-using-hugging-face-diffusers/"
   },
   {
+    "id": "5c256134d0fff78de1d2272ef9c87928",
+    "vendor": "NVIDIA Developer News",
+    "title": "Get Started with GPU-Accelerated DuckDB Analytics Using the Sirius Core Extension",
+    "url": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/",
+    "date": "2026-11-23",
+    "sourceType": "RSS",
+    "isManual": false,
+    "summary": "NVIDIA与DuckLabs合作，Sirius扩展实现DuckDB在GPU上SQL加速，大幅提升数据分析性能并降低成本。",
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
+    "link": "https://developer.nvidia.com/blog/get-started-with-gpu-accelerated-duckdb-analytics-using-the-sirius-core-extension/"
+  },
+  {
     "id": "b9023bb8c04c2e7f8284a2bb1bc4824b",
     "vendor": "沐曦",
     "title": "沐曦股份曦云C系列GPU率先完成中电信大模型Xing4.1-Preview Day 0适配 2026-11-23",
@@ -20,7 +44,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
+    "summary": "国产GPU软硬一体，高效适配大模型，赋能AI应用。",
     "link": "https://www.metax-tech.com/ndetail/12701.html"
   },
   {
@@ -43,7 +67,7 @@
     "date": "2026-11-19",
     "sourceType": "RSS",
     "isManual": false,
-    "summary": "NVIDIA DAQIRI加速高带宽传感器数据到GPU，实现科学仪器实时AI推理与分析，优化硬件-软件协同。",
+    "summary": "NVIDIA DAQIRI库使科学仪器数据能直接在GPU上实时AI推理分析，加速科学发现。",
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
     "link": "https://developer.nvidia.com/blog/enabling-real-time-ai-for-scientific-instruments-with-gpu-native-data-acquisition/"
   },
@@ -56,7 +80,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
+    "summary": "昆仑芯适配商汤大模型，深化国产芯模协同，提升LLM部署效率。",
     "link": "https://www.kunlunxin.com/news/5206.html"
   },
   {
@@ -68,7 +92,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
+    "summary": "沐曦GPU深度适配腾讯大模型，提供高效推理与国产算力支持。",
     "link": "https://www.metax-tech.com/ndetail/12697.html"
   },
   {
@@ -80,7 +104,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
+    "summary": "沐曦GPU全栈软件优化，适配日日新Loop-9B大模型，大幅降低高效推理部署门槛。",
     "link": "https://www.metax-tech.com/ndetail/12696.html"
   },
   {
@@ -96,18 +120,6 @@
     "link": "https://www.metax-tech.com/ndetail/12695.html"
   },
   {
-    "id": "7291325ea2c4da613e076c214c3ef468",
-    "vendor": "沐曦",
-    "title": "让国产算力走进科研一线｜沐曦股份与你相约第二期AI科研加速营 2026-11-13 从海量文献中快速寻找研究线索，到借助AI辅助实验方案设计，再到利用科研智能体提升研究效率，人工智能正在加速与科学研究融合，从辅助工具逐步融入科研工作核心流程，为科学发现带来新的可能。 查看更多",
-    "url": "https://www.metax-tech.com/ndetail/12694.html",
-    "date": "2026-11-13",
-    "sourceType": "HTML",
-    "isManual": false,
-    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "沐曦国产GPU及软件栈适配AI4S与大模型，赋能科研，促国产算力应用。",
-    "link": "https://www.metax-tech.com/ndetail/12694.html"
-  },
-  {
     "id": "b581aef8e50aa1af176c926a876a4f8b",
     "vendor": "昆仑芯科技",
     "title": "昆仑芯完成MiniMax H3-Image首发适配，持续完善国产AI生态",
@@ -116,7 +128,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
+    "summary": "昆仑芯适配MiniMax大模型，优化软硬协同，强化国产AI算力。",
     "link": "https://www.kunlunxin.com/news/5203.html"
   },
   {
@@ -128,7 +140,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
+    "summary": "沐曦GPU全栈适配MiniMax等大模型，提供高性能国产算力底座，加速AI应用落地。",
     "link": "https://www.metax-tech.com/ndetail/12692.html"
   },
   {
@@ -140,7 +152,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
+    "summary": "总结：昆仑芯M100芯片与超节点优化大模型推理，支持中国移动智算集群。",
     "link": "https://www.kunlunxin.com/news/5201.html"
   },
   {
@@ -152,20 +164,8 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
+    "summary": "在国产GPU上实践大模型训练推理及算子开发，共建国产AI硬核生态。",
     "link": "https://www.metax-tech.com/ndetail/12691.html"
-  },
-  {
-    "id": "65bb48cea241052f4351ac95d8cdf600",
-    "vendor": "沐曦",
-    "title": "国产 GPU 唯一入选企业！沐曦股份亮相进博会中国馆 2026-11-05 11月5日至10日，第九届中国国际进口博览会在上海举办。国家展中国馆以“开创新局面 共赢新未来”为主题，紧扣“十五五”新蓝图，集中展示我国培育新质生产力、推进高水平科技自立自强的最新成果。 查看更多",
-    "url": "https://www.metax-tech.com/ndetail/12690.html",
-    "date": "2026-11-05",
-    "sourceType": "HTML",
-    "isManual": false,
-    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
-    "link": "https://www.metax-tech.com/ndetail/12690.html"
   },
   {
     "id": "286eff814ad24dcaa08fb6c3c7bf64d1",
@@ -176,7 +176,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
+    "summary": "昆仑芯通过软硬件协同，实现MiniMax大模型快速适配与高效部署。",
     "link": "https://www.kunlunxin.com/news/5196.html"
   },
   {
@@ -188,7 +188,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
+    "summary": "壁仞GPU及软件栈快速适配阶跃星辰大模型推理，共建国产AI生态。",
     "link": "https://www.birentech.com/news/yt4wako63dg63co6kpwpi31o/"
   },
   {
@@ -224,7 +224,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
+    "summary": "壁仞科技与上海大学共建智能芯片实验室，攻关AI芯片前沿技术，提升国产GPU在大模型应用性能及生态竞争力。",
     "link": "https://www.birentech.com/news/ushlilpreh47xrx99u9oljkh/"
   },
   {
@@ -236,7 +236,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "GPU架构创新，优化大模型训练集群通信效率。",
+    "summary": "暂无智能摘要（双引擎均超时）",
     "link": "https://www.birentech.com/news/nc9aodl93m390l96hsdcxolr/"
   },
   {
