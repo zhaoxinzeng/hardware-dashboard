@@ -1,5 +1,17 @@
 [
   {
+    "id": "51fb66522f3b318a36af5fa18e7f95ef",
+    "vendor": "NVIDIA Developer News",
+    "title": "NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+    "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/",
+    "date": "2026-12-14",
+    "sourceType": "RSS",
+    "isManual": false,
+    "summary": "TensorRT LLM在Vera Rubin硬件上实现最快大模型强化学习训练性能。",
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
+    "link": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"
+  },
+  {
     "id": "97b2d5c69774ee9c3fe1393c617519e6",
     "vendor": "Hugging Face Blog",
     "title": "QVAC TranscribePsy2: More Accurate Multilingual Speech Recognition, from Phone to GPU",
@@ -7,7 +19,7 @@
     "date": "2026-12-10",
     "sourceType": "RSS",
     "isManual": false,
-    "summary": "发布跨端语音识别模型，支持手机GGUF及GPU端TensorRT推理优化",
+    "summary": "发布多语言语音识别模型，支持手机端GGUF及GPU端TensorRT推理部署",
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
     "link": "https://huggingface.co/blog/qvac/transcribepsy2"
   },
@@ -20,7 +32,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "沐曦与中电金信合作推进国产GPU与金融软件栈适配优化。",
+    "summary": "沐曦股份与中电金信合作，推进国产GPU与金融软件适配及全栈优化。",
     "link": "https://www.metax-tech.com/ndetail/12711.html"
   },
   {
@@ -31,7 +43,7 @@
     "date": "2026-12-09",
     "sourceType": "RSS",
     "isManual": false,
-    "summary": "NCCL运行时诊断功能加速定位多GPU通信故障",
+    "summary": "NCCL 2.32引入运行时诊断功能，加速多GPU通信问题排查。",
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
     "link": "https://developer.nvidia.com/blog/solve-nccl-communication-issues-faster-with-runtime-diagnostics/"
   },
@@ -44,7 +56,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "沐曦GPU完成大晓机器人具身世界模型Day 0适配",
+    "summary": "沐曦GPU完成大晓机器人具身世界模型Day0适配",
     "link": "https://www.metax-tech.com/ndetail/12710.html"
   },
   {
@@ -55,7 +67,7 @@
     "date": "2026-12-08",
     "sourceType": "RSS",
     "isManual": false,
-    "summary": "NVIDIA推出健康验证工具，保障AI工厂GPU节点稳定性与训练效率。",
+    "summary": "NVIDIA Health Validation通过标准化健康检查提升GPU集群训练稳定性。",
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
     "link": "https://developer.nvidia.com/blog/evaluating-gpu-node-health-in-ai-factories-with-nvidia-health-validation/"
   },
@@ -68,32 +80,8 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "昆仑芯分享国产AI算力创新实践，推进软硬件适配与大模型集群部署。",
+    "summary": "昆仑芯分享国产算力创新实践，推进软硬件适配与大模型集群部署。",
     "link": "https://www.kunlunxin.com/news/5212.html"
-  },
-  {
-    "id": "65ab0b5c076ea771926e9e13b20de9aa",
-    "vendor": "NVIDIA Developer News",
-    "title": "Measure GPU Compute Efficiency at Scale with NVIDIA Tensor Flop Utilization",
-    "url": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/",
-    "date": "2026-12-04",
-    "sourceType": "RSS",
-    "isManual": false,
-    "summary": "提出基于GPU遥测的大规模大模型训练计算效率衡量指标TFU。",
-    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "link": "https://developer.nvidia.com/blog/measure-gpu-compute-efficiency-at-scale-with-nvidia-tensor-flop-utilization/"
-  },
-  {
-    "id": "702dad0123ce6436e2c8836cf1bbe040",
-    "vendor": "沐曦",
-    "title": "国芯承载+国模驱动+国用落地 | 沐曦股份斩获“兴智杯”两项大奖 2026-12-04 12月2-3日，“兴智杯”全国人工智能创新应用大赛圆满收官并举行颁奖仪式。经过预赛、决赛、总决赛三轮筛选，沐曦股份应用生态团队凭借《国模国芯数字员工与企业提效解决方案》，获得国模国芯创新应用方案赛一等奖，凭借《面向国产GPU的智能算子自动生 查看更多",
-    "url": "https://www.metax-tech.com/ndetail/12704.html",
-    "date": "2026-12-04",
-    "sourceType": "HTML",
-    "isManual": false,
-    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "沐曦国产GPU实现大模型部署与智能算子优化。",
-    "link": "https://www.metax-tech.com/ndetail/12704.html"
   },
   {
     "id": "0e2995cdefc92a30ea3d7573931d40b4",
@@ -106,18 +94,6 @@
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
     "summary": "沐曦携手FlagOS完成MiniCPM5模型Day 0适配与推理验证。",
     "link": "https://www.metax-tech.com/ndetail/12705.html"
-  },
-  {
-    "id": "4512e7106f9cb61ce77f0cd126318e99",
-    "vendor": "沐曦",
-    "title": "沐曦股份曦云C系列GPU率先完成Qwen4-35B-A3B Day 0适配 2026-12-04 12月4日，阿里千问正式开源Qwen4-35B-A3B，沐曦股份同步完成该模型Day 0极速适配。沐曦股份依托曦云C系列GPU与自研MXMACA全栈软件栈，实现模型发布当日即可在沐曦算力平台开展推理验证，持续推进国产算力与国产大模型生态协同 查看更多",
-    "url": "https://www.metax-tech.com/ndetail/12706.html",
-    "date": "2026-12-04",
-    "sourceType": "HTML",
-    "isManual": false,
-    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "沐曦GPU完成Qwen4大模型Day 0适配，推进国产软硬件生态协同。",
-    "link": "https://www.metax-tech.com/ndetail/12706.html"
   },
   {
     "id": "afc1a90b4470b7739f15c6c06ed2a861",
@@ -152,7 +128,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "壁仞科技GPU完成阶跃星辰Step 5 Preview大模型Day0推理适配",
+    "summary": "暂无智能摘要（双引擎均超时）",
     "link": "https://www.birentech.com/news/yt4wako63dg63co6kpwpi31o/"
   },
   {
@@ -176,8 +152,20 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "壁仞科技完成Qwen-Image-2.1模型在壁砺166M上的Day0适配与推理验证。",
+    "summary": "暂无智能摘要（双引擎均超时）",
     "link": "https://www.birentech.com/news/yfggj6stq1vk7k0bnlrg9b1j/"
+  },
+  {
+    "id": "e7f23a960fc0adef48f4f462279787bc",
+    "vendor": "壁仞科技",
+    "title": "壁仞科技与上海大学共建“集成电路智能芯片联合实验室”",
+    "url": "https://www.birentech.com/news/ushlilpreh47xrx99u9oljkh/",
+    "date": "2026-10-22",
+    "sourceType": "HTML",
+    "isManual": false,
+    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
+    "summary": "暂无智能摘要（双引擎均超时）",
+    "link": "https://www.birentech.com/news/ushlilpreh47xrx99u9oljkh/"
   },
   {
     "id": "42ba97334494e6e83f9c45cf2762f67e",
