@@ -8,19 +8,19 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "沐曦曦云C系列GPU完成GLM-5.4 Day 0适配与推理优化。",
+    "summary": "沐曦曦云C系列GPU完成智谱GLM-5.4 Day 0适配与推理优化",
     "link": "https://www.metax-tech.com/ndetail/12725.html"
   },
   {
     "id": "d00a1b6360128062cdd07aa09ee10745",
     "vendor": "沐曦",
-    "title": "沐曦股份曦云C系列GPU率先完成腾讯混元Hy4.1 flash Day 0适配 2026-12-24",
+    "title": "沐曦股份曦云C系列GPU率先完成腾讯混元Hy4.1 flash Day 0适配 2026-12-24 12月24日，腾讯混元正式发布并开源Hy4.1 flash。沐曦股份旗下曦云C系列GPU率先完成Hy4的Day 0适配。目前，Hy4.1 flash在曦云C系列GPU平台上实现高吞吐、低延迟的稳定运行，并在复杂任务与长序列场景下保持优异 查看更多",
     "url": "https://www.metax-tech.com/ndetail/12726.html",
     "date": "2026-12-24",
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "沐曦GPU完成腾讯混元Hy4.1 flash的Day 0适配与推理优化",
+    "summary": "沐曦股份GPU完成腾讯混元Hy4.1 flash Day 0推理适配",
     "link": "https://www.metax-tech.com/ndetail/12726.html"
   },
   {
@@ -31,7 +31,7 @@
     "date": "2026-12-18",
     "sourceType": "RSS",
     "isManual": false,
-    "summary": "NVIDIA Dynamo 1.8.0推出sidecar部署模式，支持推理引擎容器化与高效推理部署。",
+    "summary": "NVIDIA Dynamo 1.8.0引入Sidecar架构，实现大模型推理引擎的容器化解耦与高效部署。",
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
     "link": "https://developer.nvidia.com/blog/run-any-inference-engine-in-its-own-container-with-a-more-modular-dynamo/"
   },
@@ -55,7 +55,7 @@
     "date": "2026-12-17",
     "sourceType": "RSS",
     "isManual": false,
-    "summary": "PyTorch微调NVIDIA Nemotron 3.5模型实现高效领域适配",
+    "summary": "PyTorch微调NVIDIA Nemotron决策大模型及GB200硬件加速",
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
     "link": "https://developer.nvidia.com/blog/fine-tune-nvidia-nemotron-3-5-decision-with-pytorch/"
   },
@@ -80,7 +80,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "沐曦GPU与上海AI实验室合作推出端到端优化智能体，实现四大科学模型性能最高提升17.1%。",
+    "summary": "沐曦GPU联合上海人工智能实验室推出AI4S模型端到端性能优化方案，四大科学模型性能最高提升17.1%",
     "link": "https://www.metax-tech.com/ndetail/12716.html"
   },
   {
@@ -92,7 +92,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "沐曦GPU完成无问芯穹EvoInf开源社区Day0适配，实现大模型推理端到端加速。",
+    "summary": "沐曦股份完成无问芯穹EvoInf开源社区Day0适配，实现大模型推理端到端加速。",
     "link": "https://www.metax-tech.com/ndetail/12718.html"
   },
   {
@@ -104,7 +104,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "沐曦股份曦云C系列完成OpenFOAM v2612 Day 0适配，实现工业仿真原生GPU加速。",
+    "summary": "沐曦曦云C系列完成OpenFOAM v2612 Day 0适配与工业仿真加速",
     "link": "https://www.metax-tech.com/ndetail/12720.html"
   },
   {
@@ -116,7 +116,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "沐曦股份参与编制国产算力基础设施标准，推动软硬件深度协同与万卡集群建设。",
+    "summary": "沐曦股份参编国产算力基础设施标准，推进软硬件协同与万卡集群建设。",
     "link": "https://www.metax-tech.com/ndetail/12714.html"
   },
   {
@@ -128,7 +128,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "昆仑芯分享国产AI算力创新实践，推进软硬件适配与大模型集群部署。",
+    "summary": "昆仑芯分享国产AI算力基座创新与大模型软硬件适配实践。",
     "link": "https://www.kunlunxin.com/news/5212.html"
   },
   {
@@ -140,7 +140,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "昆仑芯完成商汤SenseNova Loop-9B模型Day 0适配与性能优化",
+    "summary": "昆仑芯完成商汤SenseNova Loop-9B模型Day 0适配与性能优化。",
     "link": "https://www.kunlunxin.com/news/5206.html"
   },
   {
@@ -164,7 +164,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "壁仞科技GPU完成阶跃星辰Step 5 Preview大模型Day0适配与推理全链路打通。",
+    "summary": "暂无智能摘要（双引擎均超时）",
     "link": "https://www.birentech.com/news/yt4wako63dg63co6kpwpi31o/"
   },
   {
@@ -176,7 +176,7 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "壁仞科技GPU完成llm-d推理引擎适配及三大强化学习框架主线集成。",
+    "summary": "壁仞科技GPU完成llm-d推理引擎适配及三大强化学习框架集成。",
     "link": "https://www.birentech.com/news/vi4s9mme12dtnmpue4f3lqo5/"
   },
   {
@@ -188,20 +188,8 @@
     "sourceType": "HTML",
     "isManual": false,
     "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
+    "summary": "壁仞科技完成Qwen-Image-2.1模型在壁砺166M上的Day0适配与推理验证",
     "link": "https://www.birentech.com/news/yfggj6stq1vk7k0bnlrg9b1j/"
-  },
-  {
-    "id": "e7f23a960fc0adef48f4f462279787bc",
-    "vendor": "壁仞科技",
-    "title": "壁仞科技与上海大学共建“集成电路智能芯片联合实验室”",
-    "url": "https://www.birentech.com/news/ushlilpreh47xrx99u9oljkh/",
-    "date": "2026-10-22",
-    "sourceType": "HTML",
-    "isManual": false,
-    "imageUrl": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=600&auto=format&fit=crop",
-    "summary": "暂无智能摘要（双引擎均超时）",
-    "link": "https://www.birentech.com/news/ushlilpreh47xrx99u9oljkh/"
   },
   {
     "id": "42ba97334494e6e83f9c45cf2762f67e",
